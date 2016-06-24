@@ -1,6 +1,6 @@
 Welcome to the XCellAnnotator wiki!
 
-This is software was build as part of the DeExcelerator research project. More details can be found [here](https://wwwdb.inf.tu-dresden.de/misc/DeExcelarator/). 
+This is software was build as part of the [DeExcelerator](https://wwwdb.inf.tu-dresden.de/misc/DeExcelarator/) research project. 
 
 The XCellAnnotator is still in development stage. It is only tested in the following environment: 
 * **Operating System:** Windows 7 Service Pack 1
